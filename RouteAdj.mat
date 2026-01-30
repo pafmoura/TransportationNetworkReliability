@@ -1,0 +1,805 @@
+# Created by Octave 10.3.0, Thu Jan 22 11:18:10 2026 UTC <unknown@FMLV-J2KL894>
+# name: Adj
+# type: matrix
+# rows: 15
+# columns: 15
+ 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0
+ 0 0 1 0 0 0 0 1 0 0 0 0 0 0 0
+ 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0
+ 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0
+ 0 0 0 0 0 1 0 0 1 1 0 0 0 0 0
+ 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0
+ 1 0 0 0 0 0 0 0 0 0 0 1 0 0 0
+ 0 0 1 0 1 0 0 0 0 0 0 0 0 0 0
+ 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0
+ 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+ 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0
+ 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0
+ 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+ 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0
+ 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0
+
+
+# name: ROUTES
+# type: cell
+# rows: 1
+# columns: 8
+# name: <cell-element>
+# type: cell
+# rows: 1
+# columns: 6
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 18
+Boulais Pochetiere
+
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 11
+Brossolette
+
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 10
+Le Louvrel
+
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 13
+Aire du 8 Mai
+
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 6
+Gretay
+
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 15
+Mordelles Lilas
+
+
+
+
+
+
+# name: <cell-element>
+# type: cell
+# rows: 1
+# columns: 8
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 13
+La Gicquelais
+
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 18
+Boulais Pochetiere
+
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 11
+Brossolette
+
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 11
+Anita Conti
+
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 10
+Le Louvrel
+
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 13
+Aire du 8 Mai
+
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 6
+Gretay
+
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 15
+Mordelles Lilas
+
+
+
+
+
+
+# name: <cell-element>
+# type: cell
+# rows: 1
+# columns: 3
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 6
+Gretay
+
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 15
+Mordelles Patis
+
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 16
+Mordelles Eglise
+
+
+
+
+
+
+# name: <cell-element>
+# type: cell
+# rows: 1
+# columns: 4
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 6
+Couais
+
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 13
+La Gicquelais
+
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 12
+ZA Le Rachat
+
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 11
+Brossolette
+
+
+
+
+
+
+# name: <cell-element>
+# type: cell
+# rows: 1
+# columns: 3
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 6
+Gretay
+
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 15
+Mordelles Lilas
+
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 16
+Mordelles Mairie
+
+
+
+
+
+
+# name: <cell-element>
+# type: cell
+# rows: 1
+# columns: 4
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 6
+Gripay
+
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 10
+Le Louvrel
+
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 13
+Aire du 8 Mai
+
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 6
+Gretay
+
+
+
+
+
+
+# name: <cell-element>
+# type: cell
+# rows: 1
+# columns: 5
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 12
+Oree du Bois
+
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 12
+ZA Le Rachat
+
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 11
+Brossolette
+
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 11
+Anita Conti
+
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 6
+Gretay
+
+
+
+
+
+
+# name: <cell-element>
+# type: cell
+# rows: 1
+# columns: 7
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 6
+Couais
+
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 13
+La Gicquelais
+
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 18
+Boulais Pochetiere
+
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 11
+Brossolette
+
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 11
+Anita Conti
+
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 6
+Gretay
+
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 16
+Mordelles Eglise
+
+
+
+
+
+
+
+
+# name: StopList
+# type: cell
+# rows: 1
+# columns: 15
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 18
+Boulais Pochetiere
+
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 11
+Brossolette
+
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 10
+Le Louvrel
+
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 13
+Aire du 8 Mai
+
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 6
+Gretay
+
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 15
+Mordelles Lilas
+
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 13
+La Gicquelais
+
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 11
+Anita Conti
+
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 15
+Mordelles Patis
+
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 16
+Mordelles Eglise
+
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 6
+Couais
+
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 12
+ZA Le Rachat
+
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 16
+Mordelles Mairie
+
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 6
+Gripay
+
+
+
+# name: <cell-element>
+# type: sq_string
+# elements: 1
+# length: 12
+Oree du Bois
+
+
+
+
+
+# name: TravelLinkTime
+# type: cell
+# rows: 1
+# columns: 8
+# name: <cell-element>
+# type: cell
+# rows: 1
+# columns: 5
+# name: <cell-element>
+# type: scalar
+3
+
+
+
+# name: <cell-element>
+# type: scalar
+3
+
+
+
+# name: <cell-element>
+# type: scalar
+2
+
+
+
+# name: <cell-element>
+# type: scalar
+7
+
+
+
+# name: <cell-element>
+# type: scalar
+5
+
+
+
+
+
+
+# name: <cell-element>
+# type: cell
+# rows: 1
+# columns: 7
+# name: <cell-element>
+# type: scalar
+2
+
+
+
+# name: <cell-element>
+# type: scalar
+3
+
+
+
+# name: <cell-element>
+# type: scalar
+2
+
+
+
+# name: <cell-element>
+# type: scalar
+2
+
+
+
+# name: <cell-element>
+# type: scalar
+2
+
+
+
+# name: <cell-element>
+# type: scalar
+7
+
+
+
+# name: <cell-element>
+# type: scalar
+5
+
+
+
+
+
+
+# name: <cell-element>
+# type: cell
+# rows: 1
+# columns: 2
+# name: <cell-element>
+# type: scalar
+8
+
+
+
+# name: <cell-element>
+# type: scalar
+2
+
+
+
+
+
+
+# name: <cell-element>
+# type: cell
+# rows: 1
+# columns: 3
+# name: <cell-element>
+# type: scalar
+8
+
+
+
+# name: <cell-element>
+# type: scalar
+3
+
+
+
+# name: <cell-element>
+# type: scalar
+4
+
+
+
+
+
+
+# name: <cell-element>
+# type: cell
+# rows: 1
+# columns: 2
+# name: <cell-element>
+# type: scalar
+5
+
+
+
+# name: <cell-element>
+# type: scalar
+10
+
+
+
+
+
+
+# name: <cell-element>
+# type: cell
+# rows: 1
+# columns: 3
+# name: <cell-element>
+# type: scalar
+8
+
+
+
+# name: <cell-element>
+# type: scalar
+2
+
+
+
+# name: <cell-element>
+# type: scalar
+7
+
+
+
+
+
+
+# name: <cell-element>
+# type: cell
+# rows: 1
+# columns: 4
+# name: <cell-element>
+# type: scalar
+4
+
+
+
+# name: <cell-element>
+# type: scalar
+4
+
+
+
+# name: <cell-element>
+# type: scalar
+2
+
+
+
+# name: <cell-element>
+# type: scalar
+8
+
+
+
+
+
+
+# name: <cell-element>
+# type: cell
+# rows: 1
+# columns: 6
+# name: <cell-element>
+# type: scalar
+8
+
+
+
+# name: <cell-element>
+# type: scalar
+2
+
+
+
+# name: <cell-element>
+# type: scalar
+3
+
+
+
+# name: <cell-element>
+# type: scalar
+2
+
+
+
+# name: <cell-element>
+# type: scalar
+8
+
+
+
+# name: <cell-element>
+# type: scalar
+10
+
+
+
+
+
+
+
+
+# name: wAdj
+# type: matrix
+# rows: 15
+# columns: 15
+ 0 3 0 0 0 0 0 0 0 0 0 0 0 0 0
+ 0 0 3 0 0 0 0 2 0 0 0 0 0 0 0
+ 0 0 0 2 0 0 0 0 0 0 0 0 0 0 0
+ 0 0 0 0 7 0 0 0 0 0 0 0 0 0 0
+ 0 0 0 0 0 5 0 0 8 10 0 0 0 0 0
+ 0 0 0 0 0 0 0 0 0 0 0 0 10 0 0
+ 2 0 0 0 0 0 0 0 0 0 0 3 0 0 0
+ 0 0 2 0 8 0 0 0 0 0 0 0 0 0 0
+ 0 0 0 0 0 0 0 0 0 2 0 0 0 0 0
+ 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+ 0 0 0 0 0 0 8 0 0 0 0 0 0 0 0
+ 0 4 0 0 0 0 0 0 0 0 0 0 0 0 0
+ 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+ 0 0 8 0 0 0 0 0 0 0 0 0 0 0 0
+ 0 0 0 0 0 0 0 0 0 0 0 4 0 0 0
+
+
